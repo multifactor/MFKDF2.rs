@@ -1,0 +1,6 @@
+# The CI files: which machines run, and what they do. @VCNinc approves every change to them.
+# Keep this block last: the last matching line wins.
+/.github/workflows/    @VCNinc
+/.github/actions/      @VCNinc
+/.github/runs-on.yml   @VCNinc
+/.github/CODEOWNERS    @VCNinc
